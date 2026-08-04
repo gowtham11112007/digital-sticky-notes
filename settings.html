@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Settings & Preferences | StickyCraft Studio</title>
+  <meta name="description" content="Customize background animations, ambient effects, sound volume, font presets, and workspace backups.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-settings">
+  <!-- Ambient Animated Background Canvas -->
+  <canvas id="ambientCanvas" class="ambient-canvas"></canvas>
+
+  <div id="app" class="app-container">
+    
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-left">
+        <a href="index.html" class="brand-logo">
+          <div class="logo-icon">
+            <span class="logo-note note-1"></span>
+            <span class="logo-note note-2"></span>
+          </div>
+          <span class="brand-title">StickyCraft <span class="brand-badge">STUDIO 2.0</span></span>
+        </a>
+        <div class="header-divider"></div>
+        <nav class="nav-suite">
+          <a href="index.html" class="nav-link">
+            <svg class="svg-icon" viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+            <span>Workspace</span>
+          </a>
+          <a href="dashboard.html" class="nav-link">
+            <svg class="svg-icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+            <span>Analytics</span>
+          </a>
+          <a href="gallery.html" class="nav-link">
+            <svg class="svg-icon" viewBox="0 0 24 24"><path d="M22 16V4c0-1.1-.9-2-2-2H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2zm-11-4l2.03 2.71L16 11l4 5H9l2-3zM2 6v14c0 1.1.9 2 2 2h14v-2H4V6H2z"/></svg>
+            <span>Gallery</span>
+          </a>
+          <a href="settings.html" class="nav-link active">
+            <svg class="svg-icon" viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6-3.6z"/></svg>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <button id="themeToggleBtn" class="icon-btn" title="Toggle Theme">
+          <svg class="svg-icon sun-icon" viewBox="0 0 24 24"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1z"/></svg>
+          <svg class="svg-icon moon-icon hidden" viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 18.2c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l.61-.61C7.93 20.26 9.88 21 12 21c4.97 0 9-4.03 9-9 0-4.97-4.03-9-9-9z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Settings Content -->
+    <main class="page-content max-w-700">
+      <div class="page-header-banner">
+        <div>
+          <h1 class="page-title">Studio Preferences</h1>
+          <p class="page-subtitle">Customize ambient background animations, sound effects, default note styling, and storage backups.</p>
+        </div>
+      </div>
+
+      <!-- Settings Cards -->
+      <div class="settings-stack">
+        
+        <!-- Ambient Background Animations -->
+        <div class="settings-card">
+          <h3>Ambient Background Style</h3>
+          <p class="settings-desc">Choose dynamic background canvas animations for your workspace canvas.</p>
+          <div class="radio-group-grid">
+            <label class="radio-card">
+              <input type="radio" name="bgStyle" value="orbs" checked>
+              <div class="radio-card-content">
+                <span class="radio-title">Gradient Mesh Orbs</span>
+                <span class="radio-sub">Floating subtle color mesh gradients</span>
+              </div>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="bgStyle" value="particles">
+              <div class="radio-card-content">
+                <span class="radio-title">Floating Dust Particles</span>
+                <span class="radio-sub">Gentle rising paper particles</span>
+              </div>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="bgStyle" value="clean">
+              <div class="radio-card-content">
+                <span class="radio-title">Minimal Studio Clean</span>
+                <span class="radio-sub">Static grid without canvas animations</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Default Note Color & Font -->
+        <div class="settings-card">
+          <h3>Default Note Preferences</h3>
+          <p class="settings-desc">Preset options used when spawning new sticky notes.</p>
+          <div class="settings-form-row">
+            <div class="form-group">
+              <label>Default Note Color</label>
+              <select id="settingDefaultColor" class="form-control">
+                <option value="yellow">Banana Yellow</option>
+                <option value="coral">Soft Coral</option>
+                <option value="mint">Mint Green</option>
+                <option value="cyan">Ice Cyan</option>
+                <option value="lavender">Lavender Dream</option>
+                <option value="orange">Sunset Orange</option>
+                <option value="dark">Dark Graphite</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Default Font Style</label>
+              <select id="settingDefaultFont" class="form-control">
+                <option value="handwriting">Handwriting (Caveat)</option>
+                <option value="sans">Clean Sans-Serif (Jakarta)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio & Sound FX -->
+        <div class="settings-card">
+          <h3>Sound & Audio FX</h3>
+          <p class="settings-desc">Synthesized Web Audio feedback for note peeling, pin snaps, and trash crumples.</p>
+          <div class="switch-row">
+            <div>
+              <span class="switch-title">Enable Web Audio Sound FX</span>
+              <span class="switch-sub">Play tactile paper audio cues</span>
+            </div>
+            <input type="checkbox" id="settingSoundToggle" checked class="toggle-checkbox">
+          </div>
+        </div>
+
+        <!-- Data Backup & Storage -->
+        <div class="settings-card">
+          <h3>Data Backup & Restore</h3>
+          <p class="settings-desc">Export all notes and board settings into JSON files or import backups.</p>
+          <div class="settings-btn-group">
+            <button id="settingExportBtn" class="btn btn-secondary">
+              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+              <span>Export JSON Backup</span>
+            </button>
+            <button id="settingImportBtn" class="btn btn-secondary">
+              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 16h6v-6h4l-7-7-7 7h4v6zm-4 2h14v2H5v-2z"/></svg>
+              <span>Import JSON Backup</span>
+            </button>
+            <button id="settingResetBtn" class="btn btn-danger-subtle">
+              <span>Reset Factory Settings</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
